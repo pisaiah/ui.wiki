@@ -2,7 +2,7 @@ Comparison vs java.
 
 iui:
 ```v
-mut window := ui.make_window(
+mut window := ui.window(
 	title: 'My App'
 )
 
