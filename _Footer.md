@@ -1,1 +1,1 @@
-###### © 2021-2023 Isaiah. ![license](https://img.shields.io/badge/license-MIT-blue?style=flat)
+###### © 2021-2023 Isaiah. License: [MIT](https://github.com/isaiahpatton/ui/blob/master/LICENSE)
