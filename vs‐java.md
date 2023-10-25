@@ -2,14 +2,10 @@ Comparison vs java.
 
 iui:
 ```v
-mut window := ui.window(
-	title: 'My App'
-)
+mut window := ui.Window.new(title: 'My App')
 
 // Create Button
-mut btn := ui.button(
-	text: 'A Button'
-)
+mut btn := ui.Button.new(text: 'A Button')
 btn.subscribe_event('mouse_up', on_click_event)
 
 // Add Button to Window & Run
